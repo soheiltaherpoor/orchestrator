@@ -1,0 +1,4 @@
+interface:
+  display_name: Orchestrator
+  short_description: Coordinate deliverables, dependencies and specialist handoffs
+  default_prompt: Use $orchestrator to coordinate specialist skills around shared deliverables, dependency ordering and evidence-based handoffs. Respond in my language.
